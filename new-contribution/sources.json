@@ -1,0 +1,137 @@
+{
+  "investor_lists": [
+    {
+      "name": "OpenVC",
+      "url": "https://www.openvc.app/investor-lists/climate-tech-investors",
+      "category": "vc_database",
+      "selectors": {
+        "projects": ".company-card, .startup-card, .project-item, .company-item",
+        "title": "h3, h4, .company-name, .project-name",
+        "link": "a",
+        "description": ".description, .summary, .about, p",
+        "company": ".company-name, .name",
+        "location": ".location, .region, .country"
+      }
+    },
+    {
+      "name": "FindFunding.vc",
+      "url": "https://www.findfunding.vc/",
+      "category": "vc_database",
+      "selectors": {
+        "projects": ".startup-card, .company-card, .project-item, .listing-item",
+        "title": "h3, h4, .company-name, .startup-name",
+        "link": "a",
+        "description": ".description, .summary, .about, p",
+        "company": ".company-name, .startup-name",
+        "location": ".location, .region, .country"
+      }
+    }
+  ],
+  "news_sources": [
+    {
+      "name": "Renewable Energy World",
+      "url": "https://www.renewableenergyworld.com/wind-power/offshore/",
+      "category": "industry_news",
+      "selectors": {
+        "articles": "article, .article-item, .news-item",
+        "title": "h1, h2, h3, .title, .headline",
+        "link": "a",
+        "content": ".content, .body, .text, p",
+        "date": ".date, .published, time"
+      }
+    },
+    {
+      "name": "NYSERDA",
+      "url": "https://www.nyserda.ny.gov/All-Programs/Offshore-Wind/Announcements-and-Events",
+      "category": "government",
+      "selectors": {
+        "articles": ".announcement, .event, .news-item",
+        "title": "h1, h2, h3, .title",
+        "link": "a",
+        "content": ".content, .description, p",
+        "date": ".date, .published"
+      }
+    },
+    {
+      "name": "BOEM",
+      "url": "https://www.boem.gov/renewable-energy/state-activities/new-york-bight",
+      "category": "government",
+      "selectors": {
+        "articles": ".news-item, .announcement, article",
+        "title": "h1, h2, h3, .title",
+        "link": "a",
+        "content": ".content, .body, p",
+        "date": ".date, .published"
+      }
+    },
+    {
+      "name": "Con Edison Transmission",
+      "url": "https://www.conedtransmission.com/es/news-and-media-center",
+      "category": "utility",
+      "selectors": {
+        "articles": ".news-item, .press-release, article",
+        "title": "h1, h2, h3, .title",
+        "link": "a",
+        "content": ".content, .body, p",
+        "date": ".date, .published"
+      }
+    },
+    {
+      "name": "Equinor US",
+      "url": "https://www.equinor.com/where-we-are/us-news",
+      "category": "developer",
+      "selectors": {
+        "articles": ".news-item, .press-release, article",
+        "title": "h1, h2, h3, .title",
+        "link": "a",
+        "content": ".content, .body, p",
+        "date": ".date, .published"
+      }
+    },
+    {
+      "name": "Ørsted US",
+      "url": "https://us.orsted.com/new-york",
+      "category": "developer",
+      "selectors": {
+        "articles": ".news-item, .press-release, article",
+        "title": "h1, h2, h3, .title",
+        "link": "a",
+        "content": ".content, .body, p",
+        "date": ".date, .published"
+      }
+    }
+  ],
+  "api_sources": [
+    {
+      "name": "PitchBook",
+      "url": "https://api.pitchbook.com/v1/companies",
+      "category": "investment_data",
+      "requires_auth": true,
+      "api_key_env": "PITCHBOOK_API_KEY"
+    },
+    {
+      "name": "Crunchbase",
+      "url": "https://api.crunchbase.com/v3.1/organizations",
+      "category": "investment_data",
+      "requires_auth": true,
+      "api_key_env": "CRUNCHBASE_API_KEY"
+    }
+  ],
+  "analysis_categories": {
+    "clean_energy_keywords": [
+      "solar", "wind", "battery", "storage", "renewable", "clean energy", 
+      "climate tech", "carbon capture", "hydrogen", "biofuel", "geothermal",
+      "energy efficiency", "smart grid", "microgrid", "ev charging",
+      "sustainability", "green tech", "clean tech"
+    ],
+    "funding_keywords": [
+      "funding", "investment", "capital", "raise", "round", "seed", "series", 
+      "grant", "loan", "acquisition", "venture", "angel", "pre-seed"
+    ],
+    "investment_criteria": [
+      "market_size", "growth_potential", "technology_readiness", 
+      "competitive_advantage", "team_experience", "regulatory_environment",
+      "scalability", "profitability_potential", "exit_strategy"
+    ]
+  }
+}
