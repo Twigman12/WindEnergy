@@ -1,0 +1,88 @@
+{
+  "conedison_criteria": {
+    "investment_thesis_tags": [
+      "Grid Reliability & Resilience",
+      "Peak Load Reduction", 
+      "Transmission Decongestion",
+      "Electrification Infrastructure",
+      "Storm Hardening",
+      "Regulatory Compliance (CLCPA)",
+      "Energy Storage Integration",
+      "Demand Response",
+      "Grid Modernization",
+      "Renewable Integration",
+      "Microgrid Development",
+      "Smart Grid Technology",
+      "Load Balancing",
+      "Voltage Regulation",
+      "Grid Resilience"
+    ],
+    "utility_keywords": [
+      "infrastructure", "grid asset", "capital investment", "long-term asset",
+      "rate base", "utility infrastructure", "transmission", "distribution",
+      "substation", "grid reliability", "storm hardening", "peak load",
+      "demand response", "microgrid", "smart grid", "energy storage",
+      "battery storage", "grid modernization", "electrification",
+      "renewable integration", "load balancing", "voltage regulation"
+    ],
+    "ny_service_territory": [
+      "NYC", "Manhattan", "Queens", "Bronx", "Staten Island",
+      "Westchester County", "New York", "Brooklyn"
+    ],
+    "technology_focus_areas": [
+      "Grid Infrastructure", "Energy Storage", "Smart Grid",
+      "Microgrids", "Demand Response", "Renewable Integration",
+      "Electrification", "Grid Resilience", "Load Management",
+      "Transmission & Distribution", "Substation Technology",
+      "Grid Monitoring", "Predictive Maintenance"
+    ],
+    "minimum_trl_level": 4,
+    "required_grid_impact": "Medium",
+    "required_clcpa_value": "Medium"
+  },
+  "data_sources": {
+    "openvc_climate_tech": {
+      "name": "OpenVC Climate Tech Investors",
+      "url": "https://www.openvc.app/investor-lists/climate-tech-investors",
+      "description": "Climate tech investors and VC firms",
+      "priority": "high"
+    },
+    "findfunding_vc": {
+      "name": "FindFunding.vc",
+      "url": "https://www.findfunding.vc/",
+      "description": "Funding opportunities and startup database",
+      "priority": "high"
+    },
+    "pitchbook_climate": {
+      "name": "PitchBook Climate Tech",
+      "url": "https://pitchbook.com/news/reports/climate-tech",
+      "description": "Climate tech investment data",
+      "priority": "medium"
+    },
+    "crunchbase_climate": {
+      "name": "Crunchbase Climate Tech",
+      "url": "https://www.crunchbase.com/lists/climate-tech-companies",
+      "description": "Climate tech company database",
+      "priority": "medium"
+    }
+  },
+  "analysis_settings": {
+    "openai_model": "gpt-4",
+    "temperature": 0.1,
+    "max_tokens": 1000,
+    "analysis_timeout": 30
+  },
+  "filtering_criteria": {
+    "must_have": [
+      "utility_infrastructure_fit",
+      "grid_reliability_impact_medium_or_higher"
+    ],
+    "preferred": [
+      "ny_relevance",
+      "regulated_asset_potential",
+      "clcpa_compliance_high"
+    ],
+    "minimum_trl": 4,
+    "minimum_grid_impact": "Medium"
+  }
+} 

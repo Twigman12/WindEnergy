@@ -1,0 +1,47 @@
+{
+  "investor_lists": [
+    {
+      "name": "OpenVC",
+      "url": "https://www.openvc.app/investor-lists/climate-tech-investors",
+      "category": "vc_database",
+      "selectors": {
+        "projects": ".company-card, .startup-card, .project-item, .company-item",
+        "title": "h3, h4, .company-name, .project-name",
+        "link": "a",
+        "description": ".description, .summary, .about, p",
+        "company": ".company-name, .name",
+        "location": ".location, .region, .country"
+      }
+    },
+    {
+      "name": "FindFunding.vc",
+      "url": "https://www.findfunding.vc/",
+      "category": "vc_database",
+      "selectors": {
+        "projects": ".startup-card, .company-card, .project-item, .listing-item",
+        "title": "h3, h4, .company-name, .startup-name",
+        "link": "a",
+        "description": ".description, .summary, .about, p",
+        "company": ".company-name, .startup-name",
+        "location": ".location, .region, .country"
+      }
+    }
+  ],
+  "analysis_categories": {
+    "clean_energy_keywords": [
+      "solar", "wind", "battery", "storage", "renewable", "clean energy", 
+      "climate tech", "carbon capture", "hydrogen", "biofuel", "geothermal",
+      "energy efficiency", "smart grid", "microgrid", "ev charging",
+      "sustainability", "green tech", "clean tech"
+    ],
+    "funding_keywords": [
+      "funding", "investment", "capital", "raise", "round", "seed", "series", 
+      "grant", "loan", "acquisition", "venture", "angel", "pre-seed"
+    ],
+    "investment_criteria": [
+      "market_size", "growth_potential", "technology_readiness", 
+      "competitive_advantage", "team_experience", "regulatory_environment",
+      "scalability", "profitability_potential", "exit_strategy"
+    ]
+  }
+}
